@@ -66,5 +66,6 @@ their commit history and a `CONTRIBUTORS` file.
 
 ## License
 
-MIT for this repo's content. Datasets and model weights retain their own
-upstream licenses — check before redistributing (see `docs/ONBOARDING.md`).
+GPLv3 for this repo's content (see `LICENSE`). Datasets and model weights
+retain their own upstream licenses — check before redistributing (see
+`docs/ONBOARDING.md`).
